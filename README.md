@@ -69,7 +69,7 @@ This journey feeds directly into my [portfolio](https://awel-abduljelil.netlify.
 | NoSQL injection | 0 / 4 | ⬜ Not started |
 | API testing | 4 / 5 | 🟡 In progress |
 | Web LLM attacks | 0 / 8 | ⬜ Not started |
-| Web cache deception | 4 / 5 | 🟡 In progress |
+| Web cache deception | 5 / 5 | ✅ Complete |
 
 > Status legend: ✅ Complete = all labs in the category are solved. 🟡 In progress = at least one lab is solved but the category is not complete. ⬜ Not started = no labs in the category have been solved yet.
 
